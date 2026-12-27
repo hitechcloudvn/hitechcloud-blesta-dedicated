@@ -1,0 +1,23 @@
+{
+    "version": "0.1.0",
+    "name": "HitechcloudDedicated.name",
+    "description": "HitechcloudDedicated.description",
+    "authors": [
+        {
+            "name": "HiTechCloud",
+            "url": "https://github.com/hitechcloudvn/hitechcloud-blesta-dedicated"
+        }
+    ],
+    "service": {
+        "name_key": "hitechcloud_domain"
+    },
+    "package": {
+        "name_key": "hitechcloud_domain"
+    },
+    "module": {
+        "row": "HitechcloudDedicated.module_row",
+        "rows": "HitechcloudDedicated.module_row_plural",
+        "row_key": "account_name"
+    },
+    "icon": "bi-cloud"
+}
